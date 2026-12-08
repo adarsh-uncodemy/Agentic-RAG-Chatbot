@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+!.env.example
+
+# generated data
+backend/database/*
+!backend/database/.gitkeep
+
+# user uploads (keep the sample document)
+backend/uploads/*
+!backend/uploads/company-policy.pdf
+!backend/uploads/.gitkeep
+
+# logs / OS / editor
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/

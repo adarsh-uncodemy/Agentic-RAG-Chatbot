@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics - Agentic RAG Chatbot</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/dashboard.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="analytics" data-root="../">
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Open menu"></button>
+        <h1>Analytics</h1>
+        <div class="topbar-right">
+          <button class="btn btn-ghost btn-sm" id="resetBtn" type="button">Reset data</button>
+          <span class="pill" id="statusPill"><span class="dot"></span><span class="label">Checking...</span></span>
+          <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"></button>
+        </div>
+      </header>
+
+      <div class="content" id="analyticsRoot">
+        <div class="empty"><span class="spinner"></span></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/analytics.js"></script>
+</body>
+</html>

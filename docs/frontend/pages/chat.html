@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat - Agentic RAG Chatbot</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/chat.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="chat" data-root="../" class="chat-page">
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Open menu"></button>
+        <h1>Chat</h1>
+        <div class="topbar-right">
+          <button class="btn btn-ghost btn-sm" id="newChatBtn" type="button">New chat</button>
+          <span class="pill" id="statusPill"><span class="dot"></span><span class="label">Checking...</span></span>
+          <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"></button>
+        </div>
+      </header>
+
+      <div class="chat-wrap">
+        <div class="messages" id="messages"></div>
+
+        <div class="composer">
+          <form class="composer-box" id="chatForm" autocomplete="off">
+            <textarea id="chatInput" rows="1" placeholder="Ask about your company documents..." maxlength="2000"></textarea>
+            <button class="send-btn" id="sendBtn" type="submit" aria-label="Send">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg>
+            </button>
+          </form>
+          <div class="composer-hint">Enter to send &middot; Shift+Enter for a new line &middot; Answers come only from your uploaded documents</div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/chat.js"></script>
+</body>
+</html>
